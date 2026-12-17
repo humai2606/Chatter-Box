@@ -61,17 +61,6 @@ The main purpose of Chatter Box is to create a smooth communication experience w
 7. The message is delivered and displayed in the conversation.
 8. Users can revisit their previous conversations.
 
-## Technologies and Tools
-
-| Technology | Purpose |
-|---|---|
-| React.js | Component-based UI development |
-| Vite | Development server and build tool |
-| JavaScript | Application functionality |
-| CSS3 | Interface styling and responsive layouts |
-| Git | Version control |
-| GitHub | Source code management |
-
 ## Conclusion
 
 Chatter Box is designed to demonstrate how modern web technologies can be used to build an interactive communication platform. Through reusable React components, structured application architecture, and messaging features, the project provides practical experience in developing modern web applications and understanding the fundamentals of real-time communication systems.
