@@ -30,11 +30,8 @@ Gain practical experience in Frontend and Full Stack Development.
 - All, Unread, and Groups categories
 - Responsive UI design
 
-Usually:
-
-```text
+Home page:
 http://localhost:5173/
-```
 
 ## 4. Application Workflow
 
