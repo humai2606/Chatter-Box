@@ -31,7 +31,7 @@ Gain practical experience in Frontend and Full Stack Development.
 - Responsive UI design
 
 Home page:
-http://localhost:5173/
+ http://localhost:5173/
 
 ## 4. Application Workflow
 
