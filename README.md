@@ -30,12 +30,6 @@ Gain practical experience in Frontend and Full Stack Development.
 - All, Unread, and Groups categories
 - Responsive UI design
 
-Usually:
-
-```text
-http://localhost:5173/
-```
-
 ## 4. Application Workflow
 
 1. **Application Launch:** The user opens the ChatterBox application in a web browser.
