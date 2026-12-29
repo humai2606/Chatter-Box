@@ -30,7 +30,32 @@ Gain practical experience in Frontend and Full Stack Development.
 - All, Unread, and Groups categories
 - Responsive UI design
 
-## 4. Application Workflow
+## 4. Components
+
+1. **Sidebar.jsx** – Displays the list of conversations.
+2. **ChatHeader.jsx** – Displays the selected contact's name.
+3. **Layout.jsx** – Organizes the sidebar and chat area.
+4. **ChatListItem.jsx** – Displays individual conversation details using Props.
+5. **MessageBubble.jsx** – Displays sent and received messages.
+
+## Screenshots
+
+### Main Chat View
+
+### Aisha Conversation
+<img width="1893" height="800" alt="{DF265D54-2D73-4B8A-AAAF-68A725D65742}" src="https://github.com/user-attachments/assets/b8166aab-8df2-4847-8c5c-73ff4611d249" />
+
+### Rahul Conversation
+<img width="1892" height="775" alt="{921C511D-A2E7-490B-83E4-F337658664B1}" src="https://github.com/user-attachments/assets/06a33ebf-1f81-4695-9ecb-08b59f24acc7" />
+
+### Priya Conversation
+<img width="1886" height="786" alt="{E80BCE2E-A7FE-4153-8F2A-A9ABC3249F07}" src="https://github.com/user-attachments/assets/92b34193-f77c-474d-b8f0-2aad27e323b5" />
+
+### John Conversation
+<img width="1890" height="776" alt="{32035641-92B1-4117-A5BB-86F370A407BE}" src="https://github.com/user-attachments/assets/f3403f65-6fc7-44cf-863b-79e7b2e69d61" />
+
+
+## 5. Application Workflow
 
 1. **Application Launch:** The user opens the ChatterBox application in a web browser.
 2. **Home Page:** The main interface displays the ChatterBox dashboard.
@@ -40,11 +65,11 @@ Gain practical experience in Frontend and Full Stack Development.
 6. **Chat Categories:** All, Unread, and Groups categories are displayed to organize conversations.
 7. **Welcome Section:** The home screen displays a welcome message and a Start Chatting button.
 
-## 5. Current Project Status
+## 6. Current Project Status
 
 The current version focuses on frontend UI development. Chat selection, real-time messaging, authentication, and backend integration are not implemented yet.
 
-## 6. Future Enhancements
+## 7. Future Enhancements
 
 - User authentication
 - One-to-one messaging
